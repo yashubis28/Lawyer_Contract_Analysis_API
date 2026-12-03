@@ -1,4 +1,4 @@
-# Lawyer Contract API
+# Lawyer Contract Analysis API
 
 FastAPI service that accepts PDF/TXT contracts, extracts their text, and
 generates a structured contract analysis. Gemini is tried first when an API
